@@ -1,6 +1,6 @@
 # Table of Contents
-1. [Page 1](Title)
-2. [Page 2](Subtitle)
+1. [Page 1](#Title)
+2. [Page 2](##Subtitle)
 
 
 # Title
