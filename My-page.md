@@ -11,7 +11,7 @@ Content
 
 [jaimedelrio12@gmail.com](mailto:jaimedelrio12@gmail.com)
 
-<div align="left">
+<div align="right">
       <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
          <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
       </a>
