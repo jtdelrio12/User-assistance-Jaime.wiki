@@ -1,3 +1,1 @@
-# Title
-## Subtitle
-Content
+Welcome to the User-assistance-Jaime wiki!
